@@ -1,0 +1,6 @@
+# Ignore raw data files
+Aviation_Data.csv
+
+# Ignore common unnecessary files
+*.log
+.DS_Store
